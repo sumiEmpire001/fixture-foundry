@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(fixture_foundry_cpp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(fixture_test cpp/test.cpp)
+target_include_directories(fixture_test PRIVATE cpp/include)
+enable_testing()
+add_test(NAME fixture_test COMMAND fixture_test)
